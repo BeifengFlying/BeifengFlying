@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/hello-dark.svg">
-  <img alt="Hi, I'm Beifeng! 北风 · 写写代码，拍拍照片，偶尔发呆。" src="./assets/hello-light.svg" width="100%">
+  <img alt="Hi, I'm Beifeng! 北风 · 写写代码，拍拍照片，偶尔发呆" src="./assets/hello-light.svg" width="100%">
 </picture>
 
 `CS Student` `C++` `Python` `JavaScript`
